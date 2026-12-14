@@ -155,14 +155,51 @@ section p {
 
 .card {
   background-color: white;
-  padding: 20px;
-  width: 220px;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  width: 240px;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border-top: 5px solid gold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.card-icon {
+  display: block;
+  font-size: 34px;
+  color: #1e3a5f;
+  margin-bottom: 10px;
+}
+
+.day {
+  display: inline-block;
+  background-color: #1e3a5f;
+  color: gold;
+  padding: 2px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
 }
 
 .card h3 {
+  color: #1e3a5f;
   margin-bottom: 8px;
+}
+
+.time {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.time i {
+  color: #d4a800;
+  margin-right: 6px;
 }
 
 /* Events list */
@@ -319,22 +356,32 @@ footer a {
     </p>
   </section>
 
-  <!-- SERVICES -->
+    <!-- SERVICES -->
   <section id="services" class="gray">
     <h2>Service Times</h2>
     <div class="cards">
+
       <div class="card">
-        <h3>Sunday Morning</h3>
-        <p>8:00 AM</p>
+        <i class="fa-solid fa-church card-icon"></i>
+        <span class="day">Sunday</span>
+        <h3>Sunday Service</h3>
+        <p class="time"><i class="fa-regular fa-clock"></i> 4:00 PM - 8:00 PM</p>
       </div>
+
       <div class="card">
-        <h3>Sunday Worship</h3>
-        <p>10:30 AM</p>
+        <i class="fa-solid fa-hands-praying card-icon"></i>
+        <span class="day">Wednesday</span>
+        <h3>Prayer Meeting</h3>
+        <p class="time"><i class="fa-regular fa-clock"></i> 7:00 PM - 8:30 PM</p>
       </div>
+
       <div class="card">
-        <h3>Bible Study</h3>
-        <p>Wednesday, 7:00 PM</p>
+        <i class="fa-solid fa-people-group card-icon"></i>
+        <span class="day">Saturday</span>
+        <h3>Youth Fellowship</h3>
+        <p class="time"><i class="fa-regular fa-clock"></i> 5:00 PM - 7:00 PM</p>
       </div>
+
     </div>
   </section>
 
@@ -356,9 +403,9 @@ footer a {
         <option value="">Choose an event</option>
       </select>
       <input type="text" id="reg-name" placeholder="Your full name">
-      <input type="tel" id="reg-phone" placeholder="Phone number">
+      <input type="tel" id="reg-phone" placeholder="Phone number or any ">
       <input type="email" id="reg-email" placeholder="Email (optional)">
-           <input type="text" id="reg-church" placeholder="What church or place are you from?">
+           <input type="text" id="reg-church" placeholder="What church or place are you from?(optional)">
       <button type="submit">Register</button>
       <p id="reg-message"></p>
     </form>
